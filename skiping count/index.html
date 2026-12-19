@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkipCount</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>SkipCount</h1>
+
+  <div class="container">
+    <div class="video-box">
+      <video id="video" autoplay playsinline muted></video>
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="stats">
+      <h2>Jumps</h2>
+      <div id="count">0</div>
+      <p id="status">Camera start pannala</p>
+
+      <div class="grid">
+        <div class="card"><span id="time">00:00</span><small>Time</small></div>
+        <div class="card"><span id="jpm">0</span><small>Jumps/min</small></div>
+        <div class="card"><span id="cal">0.0</span><small>Calories (approx)</small></div>
+      </div>
+
+      <div class="controls">
+        <button id="startBtn">Start Camera</button>
+        <button id="pauseBtn" disabled>Pause</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+
+      <div class="settings">
+        <label>
+          Sensitivity: <b id="sensVal">5</b>/10
+          <input type="range" id="sens" min="1" max="10" step="1" value="5" />
+        </label>
+        <label>
+          Goal:
+          <input type="number" id="goal" value="100" min="1" />
+        </label>
+        <label>
+          <input type="checkbox" id="beepToggle" checked />
+          Beep every 10 jumps
+        </label>
+      </div>
+
+      <h3>History</h3>
+      <ul id="history"></ul>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

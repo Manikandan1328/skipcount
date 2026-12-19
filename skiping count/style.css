@@ -1,0 +1,90 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: sans-serif;
+  text-align: center;
+}
+.container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.video-box {
+  position: relative;
+  width: 640px;
+  max-width: 100%;
+}
+video, canvas {
+  width: 100%;
+  border-radius: 12px;
+}
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#count {
+  font-size: 6rem;
+  font-weight: bold;
+  color: #00e676;
+}
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.stats {
+  min-width: 280px;
+  max-width: 340px;
+}
+.grid {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 10px 0;
+}
+.card {
+  background: #1e1e1e;
+  border-radius: 10px;
+  padding: 10px;
+  flex: 1;
+}
+.card span {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+.card small {
+  color: #aaa;
+}
+.settings {
+  text-align: left;
+  margin: 15px 0;
+}
+.settings label {
+  display: block;
+  margin: 8px 0;
+}
+.settings input[type="range"] {
+  width: 100%;
+}
+.settings input[type="number"] {
+  width: 80px;
+}
+#history {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  font-size: 0.9rem;
+}
+#history li {
+  background: #1e1e1e;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 8px;
+}
+#history li.best {
+  border-left: 4px solid #ffd600;
+}
